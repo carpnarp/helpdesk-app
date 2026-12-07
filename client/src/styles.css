@@ -1,0 +1,46 @@
+:root{
+  --bg:#f4f6fb; --panel:#fff; --ink:#1a2233; --muted:#687087; --line:#e3e7ef;
+  --accent:#4f46e5; --open:#3b82f6; --prog:#f59e0b; --res:#22c55e; --closed:#94a3b8;
+  --low:#94a3b8; --medium:#f59e0b; --high:#ef4444;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.center,.auth{min-height:100vh;display:flex;align-items:center;justify-content:center}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 14px;transition:.15s}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button.primary:hover{filter:brightness(1.08)}
+button.ghost{background:#fff;color:var(--ink)}
+button.link{background:none;border:none;color:var(--accent);padding:4px}
+input,textarea,select{font:inherit;width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;margin:5px 0;background:#fff;color:var(--ink)}
+.muted{color:var(--muted)} .sm{font-size:12px} .hint{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+.err{background:#fde8e8;color:#b42318;border-radius:8px;padding:8px 10px;font-size:13px;margin:6px 0}
+
+/* auth */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px;width:360px;box-shadow:0 12px 40px rgba(20,30,60,.1);display:flex;flex-direction:column;gap:2px}
+.card h1{margin:0 0 2px;font-size:24px}
+
+/* app */
+.appwrap{min-height:100vh}
+.top{display:flex;align-items:center;gap:12px;padding:14px 22px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top .brand{font-weight:800;font-size:17px}.top .sp{flex:1}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:20px 22px;align-items:start}
+@media(max-width:900px){.board{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.board{grid-template-columns:1fr}}
+.col{background:#eef1f7;border:1px solid var(--line);border-radius:12px;padding:12px;min-height:80px}
+.col h3{font-size:13px;margin:0 0 10px;display:flex;align-items:center;gap:8px;color:#394256;text-transform:uppercase;letter-spacing:.04em}
+.col .n{background:#fff;border:1px solid var(--line);border-radius:20px;padding:0 8px;font-size:12px}
+.ticket{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px;margin-bottom:10px;cursor:pointer;transition:.15s}
+.ticket:hover{box-shadow:0 6px 18px rgba(20,30,60,.1);transform:translateY(-1px);border-color:#cdd4e3}
+.ticket .tt{font-weight:600;margin:6px 0 4px;font-size:14px}
+.pri{display:inline-block;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:20px;color:#fff}
+.pri.low{background:var(--low)}.pri.medium{background:var(--medium)}.pri.high{background:var(--high)}
+
+/* modal */
+.overlay{position:fixed;inset:0;background:rgba(15,20,35,.5);display:flex;align-items:center;justify-content:center;padding:18px;z-index:20}
+.modal{background:#fff;border-radius:16px;padding:24px;width:520px;max-width:100%;max-height:88vh;overflow:auto;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal .x{position:absolute;top:12px;right:12px;border:none;background:none;font-size:16px}
+.row{display:flex;align-items:center;gap:10px}
+.statusrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.statusrow button{font-size:13px;padding:6px 12px}
+.cmt{background:#f4f6fb;border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin:7px 0;font-size:14px}
